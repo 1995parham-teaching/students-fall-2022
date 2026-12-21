@@ -6,7 +6,7 @@ toolchain go1.26.4
 
 require (
 	github.com/99designs/gqlgen v0.17.98
-	github.com/go-ozzo/ozzo-validation/v4 v4.5.0
+	github.com/go-ozzo/ozzo-validation/v4 v4.6.0
 	github.com/labstack/echo/v4 v4.16.6
 	github.com/vektah/gqlparser/v2 v2.5.66
 	gorm.io/driver/sqlite v1.6.0
